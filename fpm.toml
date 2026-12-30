@@ -24,7 +24,7 @@ implicit-external = false
 source-form = "free"
 
 [dependencies]
-fortio = { git = "https://github.com/lazy-fortran/fortio.git", rev = "daa1bb456b5354dc21c89c1a04431369656fe889" }
+fortio = { git = "https://github.com/lazy-fortran/fortio.git", rev = "e1f06ff0055ee8a37acf1718894f6e8a14457120" }
 
 [extra.fo]
 raise-pins = true
