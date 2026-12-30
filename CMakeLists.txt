@@ -34,7 +34,7 @@ if(FORTARRAY_BUILD_IO)
         endif()
         FetchContent_Declare(fortio
             GIT_REPOSITORY https://github.com/lazy-fortran/fortio.git
-            GIT_TAG 600355e83c475d8869884e3d9b3a41b80fc0e00e
+            GIT_TAG 6096193657c098f7b48413edcd02e09d8d1c3775
             GIT_SHALLOW FALSE
         )
         FetchContent_MakeAvailable(fortio)
